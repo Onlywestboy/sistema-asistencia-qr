@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Control - Asistencia</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; background: #f4f7f6; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); display: inline-block; }
+        img { margin-top: 20px; border: 5px solid #fff; }
+        button { margin-top: 20px; padding: 10px 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Panel del Profesor</h1>
+        <p>Escanea el siguiente código para registrar asistencia:</p>
+        <div id="qr-container">
+            <img src="/ver-qr" alt="Cargando QR...">
+        </div>
+        <br>
+        <button onclick="location.href='/'">Cerrar Sesión</button>
+    </div>
+</body>
+</html>
